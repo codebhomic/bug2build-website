@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events - Bug2Build</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/events-page.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/hero.css">
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="images/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="images/favicon-16x16.png"
+    />
+    <link rel="manifest" href="images/site.webmanifest" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="./" class="logo"
+        ><img src="images/logo_dark_transparent.png" height="50" width="50"
+      /></a>
+      <nav class="nav">
+        <a href="https://bug2build.in/">Home</a>
+        <a href="https://bug2build.in/about_us.html">About</a>
+        <a href="https://events.bug2build.in">Events</a>
+        <a href="https://teams.bug2build.in/">Team</a>
+        <a href="https://contributors.bug2build.in/">Contributors</a>
+        <a href="https://partnership.bug2build.in/">Partnership</a>
+        <a href="https://bug2build.in/index.html#contact">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    
+
+    <!-- Hero Section -->
+    <section class="events-hero">
+      <div class="hero-content">
+        <h1>Events & Happenings</h1>
+        <p>
+          Discover exciting events, workshops, and hackathons that fuel
+          innovation and learning.
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Events</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">250+</span>
+            <span class="stat-label">Participants</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Workshops</span>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="hero-image">
+            <img src="images/events-hero.jpg" alt="Events Hero" onerror="this.style.display='none'">
+        </div> -->
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section style1-cards">
+      <h2>Upcoming & Past Events</h2>
+
+      <!-- Filters and Search -->
+      <div class="filters-container">
+        <div class="search-bar">
+          <input type="text" id="search-input" placeholder="Search events..." />
+          <i class="fas fa-search"></i>
+        </div>
+        <div class="filter-controls">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select">
+            <option value="date-asc">Date (Earliest First)</option>
+            <option value="date-desc">Date (Latest First)</option>
+            <option value="name-asc">Name (A-Z)</option>
+            <option value="name-desc">Name (Z-A)</option>
+          </select>
+          <label for="date-from">From:</label>
+          <input type="date" id="date-from" />
+          <label for="date-to">To:</label>
+          <input type="date" id="date-to" />
+          <button id="clear-filters">Clear Filters</button>
+        </div>
+      </div>
+
+      <!-- Event Tabs -->
+      <div class="event-tabs">
+        <button class="tab-btn active" data-tab="all">All</button>
+        <button class="tab-btn" data-tab="upcoming">Upcoming</button>
+        <button class="tab-btn" data-tab="ongoing">Ongoing</button>
+        <button class="tab-btn" data-tab="past">Past</button>
+      </div>
+
+      <div class="events-list" id="events-list">
+        <!-- Demo Events -->
+        <div
+          class="event-card highlight-event"
+          data-date="2025-09-13"
+          data-title="Online SIH Masterclass: Journey from Idea to Victory"
+          data-image="images/SIH Masterclass By Ex SIH Winner.jpg"
+        >
+          <div class="event-image">
+            <img
+              style="background-position: top !important"
+              src="images/SIH Masterclass By Ex SIH Winner.jpg"
+              alt="SIH Masterclass"
+              onerror="this.src='https://via.placeholder.com/300x200/1f1f1f/9f49f0?text=SIH+Masterclass'"
+            />
+            <div class="event-category">
+              <i class="fas fa-trophy"></i> Workshop
+            </div>
+          </div>
+          <div class="event-header">
+            <div class="event-date">
+              <i class="fas fa-calendar-alt"></i> September 13, 2025
+            </div>
+            <div class="event-type upcoming">Upcoming</div>
+          </div>
+          <div class="event-info">
+            <h3>Online SIH Masterclass: Journey from Idea to Victory</h3>
+            <p>
+              An Online SIH Masterclass: Journey from Idea to Victory, led by an
+              ex-SIH winner. The session will guide students through
+              problem-solving, mentorship, and doubt-clearing, preparing them to
+              participate effectively in internal hackathons and turn their
+              ideas into impactful projects.
+            </p>
+            <button class="expand-btn" aria-label="Expand event details">
+              <i class="fas fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="event-card highlight-event"
+          data-date="2025-10-16"
+          data-title="Digital Literacy and Technology Awareness Workshop"
+          data-image="images/Digital Awareness Programs for Rural School Students.jpg"
+        >
+          <div class="event-image">
+            <img
+              src="images/Digital Awareness Programs for Rural School Students.jpg"
+              alt="Digital Literacy and Technology Awareness Workshop"
+              onerror="this.src='https://via.placeholder.com/300x200/1f1f1f/9f49f0?text=Cyber+Awareness'"
+            />
+            <div class="event-category">
+              <i class="fas fa-shield-alt"></i> Awareness
+            </div>
+          </div>
+          <div class="event-header">
+            <div class="event-date">
+              <i class="fas fa-calendar-alt"></i> October 18, 2025
+            </div>
+            <div class="event-type upcoming">Upcoming</div>
+          </div>
+          <div class="event-info">
+            <h3>
+              Digital Literacy and Technology Awareness Workshop For Rural
+              Government School
+            </h3>
+            <p>
+              A Digital Literacy and Technology Awareness Workshop for 250+
+              students of a rural government school, promoting digital literacy
+              and safe internet use. The session aligns with Digital India and
+              various state government initiatives to empower youth with
+              essential cyber safety and technology awareness.
+            </p>
+            <button class="expand-btn" aria-label="Expand event details">
+              <i class="fas fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="event-card highlight-event"
+          data-date="2025-11-08"
+          onclick="window.location.href='https://events.bug2build.in/event/awareness.html'"
+          data-title="IIT Ropar Workshop & Exploring AI, ML & Data Science"
+          data-image="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=400&h=200&fit=crop&crop=center"
+        >
+          <div class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=400&h=200&fit=crop&crop=center"
+              alt="IIT Ropar Workshop"
+              onerror="this.src='https://via.placeholder.com/300x200/1f1f1f/9f49f0?text=IIT+Ropar+Workshop'"
+            />
+            <div class="event-category"><i class="fas fa-brain"></i> AI/ML</div>
+          </div>
+          <div class="event-header">
+            <div class="event-date">
+              <i class="fas fa-calendar-alt"></i> November 8, 2025
+            </div>
+            <div class="event-type upcoming">Upcoming</div>
+          </div>
+          <div class="event-info">
+            <h3>IIT Ropar Workshop & Exploring AI, ML & Data Science</h3>
+            <p>
+              Facilitating a group of enthusiastic students to attend One-Day
+              Offline Workshop at IIT Ropar on AI & Machine Learning, Data
+              Science with Power BI, and AI with ChatGPT on 9th November.
+              Through this initiative, we aim to provide hands-on exposure to
+              emerging technologies and support students in connecting with
+              national-level learning opportunities.
+            </p>
+            <button class="expand-btn" aria-label="Expand event details">
+              <i class="fas fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="event-card"
+          data-date="2026-02-25"
+          data-title="Hackathon 2026: Build the Future"
+          data-image="https://res.infoq.com/articles/hackathon-developer-innovation/en/headerimage/generatedHeaderImage-1662578814159.jpg"
+        >
+          <div class="event-image">
+            <img
+              src="https://res.infoq.com/articles/hackathon-developer-innovation/en/headerimage/generatedHeaderImage-1662578814159.jpg"
+              alt="Hackathon 2026"
+              onerror="this.src='https://via.placeholder.com/300x200/1f1f1f/9f49f0?text=Hackathon+2025'"
+            />
+            <div class="event-category">
+              <i class="fas fa-code"></i> Hackathon
+            </div>
+          </div>
+          <div class="event-header">
+            <div class="event-date">
+              <i class="fas fa-calendar-alt"></i> December 15, 2025
+            </div>
+            <div class="event-type upcoming">Upcoming</div>
+          </div>
+          <div class="event-info">
+            <h3>Hackathon 2026: Build the Future</h3>
+            <p>
+              Join our annual hackathon where teams compete to solve real-world
+              problems using technology. Prizes, mentorship, and networking
+              opportunities await the winners.
+            </p>
+            <button class="expand-btn" aria-label="Expand event details">
+              <i class="fas fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <section class="contact-footer">
+      <div class="footer-container">
+        <!-- Left Side - Categories -->
+        <div class="footer-left" data-aos="fade-right" data-aos-delay="300">
+          <h2 class="footer-title">Where we are?</h2>
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.226599605278!2d76.59849284999999!3d30.683899899999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fe5b4792036c3%3A0x43dc4f9b168ff64a!2sMajatri%2C%20Punjab%20140307!5e0!3m2!1sen!2sin!4v1761561553444!5m2!1sen!2sin"
+            width="500"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+
+          <!-- <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">All Events</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Our Blogs</a></li>
+                </ul> -->
+
+          <!-- <h2 class="footer-title">More</h2>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul> -->
+        </div>
+
+        <!-- Right Side - Contact -->
+        <div class="footer-right" data-aos="fade-left" data-aos-delay="300">
+          <h2 class="footer-title">Contact Us</h2>
+          <p class="footer-desc">
+            Have questions or want to collaborate? Reach out to us!
+          </p>
+          <p class="footer-desc">
+            Email: <a href="#" style="color: #006aff">contact@bug2build.in</a>
+          </p>
+
+          <div class="footer-social">
+            <a target="_blank" href="https://github.com/bug2build-group"
+              ><i class="fab fa-github fa-2x"></i
+            ></a>
+            <a target="_blank" href="https://bit.ly/bug2build-group"
+              ><i class="fa-brands fa-whatsapp fa-2x"></i
+            ></a>
+            <a
+              target="_blank"
+              href="https://www.linkedin.com/company/bug2builds/"
+              ><i class="fab fa-linkedin fa-2x"></i
+            ></a>
+            <a target="_blank" href="https://www.instagram.com/_bug2build_/"
+              ><i class="fa-brands fa-instagram fa-2x"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="footer-rights">&copy; 2025 Bug2Build. All rights reserved.</div>
+    <!-- Footer Section -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/events.js"></script>
+  </body>
+</html>

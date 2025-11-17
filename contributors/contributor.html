@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Team - Bug2Build</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/contributor.css">
+    <link rel="stylesheet" href="css/footer.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+<link rel="manifest" href="images/site.webmanifest">
+</head>
+
+<body>
+    <header class="header"><a href="./" class="logo"><img src="images/logo_dark_transparent.png" height="50" width="50" /></a>
+        <nav class="nav">
+           <a href="https://bug2build.in/">Home</a>
+            <a href="https://bug2build.in/about_us.html">About</a>
+            <a href="https://events.bug2build.in">Events</a>
+            <a href="https://teams.bug2build.in/">Team</a>
+            <a href="https://contributors.bug2build.in/">Contributors</a>
+            <a href="https://partnership.bug2build.in/">Partnership</a>
+            <a href="https://bug2build.in/index.html#contact">Contact</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <section class="main-header" >
+        <h1 class="main-title" id="header">
+            Thanks for Your Contribution
+            <div class="title-underline"></div>
+        </h1>
+    </section>
+    <main class="container">
+        <!-- Contributors -->
+        <div class="member-card" id="membercard">
+            <span class="particle-effect"></span>
+            <span class="particle-effect"></span>
+            <span class="particle-effect"></span>
+
+            <div class="card-left">
+                <img id="image" src="" class="profile-photo" />
+            </div>
+
+            <div class="card-right">
+                <div class="name-row">
+                    <h3 class="member-name" id="name"></h3>
+                </div>
+
+                <p class="member-position"></p>
+
+                <p class="contribution-date">Contribution From: <span id="date"></span></p>
+                <p class="contribution-details" id="details">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab voluptate deserunt quasi neque
+                    libero beatae aliquid quam adipisci dicta, asperiores veniam illum voluptatibus assumenda omnis
+                    nobis consectetur voluptas rem pariatur!
+                </p>
+
+                <!-- Download Button -->
+                <a href="certificate.pdf" class="certificate-btn" id="certificate-btn" download>
+                    Download Certificate
+                </a>
+
+                <!-- Verification Button -->
+                <button id="verify-btn" class="verify-btn">
+                    Verify Certificate
+                </button>
+                <p class="certificate-date">
+                    Certificate Issued on: 08 - 01 - 2024
+                </p>
+            </div>
+        </div>
+        <!-- Contributors END -->
+    </main>
+
+    <!-- Footer Section  -->
+    <section class="contact-footer">
+        <div class="footer-container">
+            <!-- Left Side - Categories -->
+            <div class="footer-left" data-aos="fade-right" data-aos-delay="300">
+                <h2 class="footer-title">Where we are?</h2>
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.226599605278!2d76.59849284999999!3d30.683899899999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fe5b4792036c3%3A0x43dc4f9b168ff64a!2sMajatri%2C%20Punjab%20140307!5e0!3m2!1sen!2sin!4v1761561553444!5m2!1sen!2sin"
+                    width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- Right Side - Contact -->
+            <div class="footer-right" data-aos="fade-left" data-aos-delay="300">
+                <h2 class="footer-title">Contact Us</h2>
+                <p class="footer-desc">Have questions or want to collaborate? Reach out to us!</p>
+                <p class="footer-desc">Email: <a href="#" style="color: #006aff;">contact@bug2build.in</a></p>
+                <div class="footer-social">
+                    <a target="_blank" href="https://github.com/bug2build-group"><i class="fab fa-github fa-2x"></i></a>
+                    <a target="_blank" href="https://bit.ly/bug2build-group"><i
+                            class="fa-brands fa-whatsapp fa-2x"></i></a>
+                    <a target="_blank" href="https://www.linkedin.com/company/bug2builds/"><i
+                            class="fab fa-linkedin fa-2x"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/_bug2build_/"><i
+                            class="fa-brands fa-instagram fa-2x"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <div class="footer-rights">
+        &copy; 2025 Bug2Build. All rights reserved.
+    </div>
+    <!-- Footer Section  -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/script.js"></script>
+    <script>
+    
+        const params = new URLSearchParams(window.location.search);
+        const userId = params.get('id');
+        document.getElementById("verify-btn").addEventListener('click', function() {
+             fetch('https://contributors.bug2build.in/contributors.json')
+            .then(res => res.json())
+            .then(data => {
+                const contributor = data.find(item => item.uniqueId === userId);
+                if (!contributor) {
+                     Swal.fire({
+                      title: "Not Verified",
+                      text: "Your Certificate is not able to verified by Bug2Build!",
+                      icon: "error"
+                    });
+                }else{
+                     Swal.fire({
+                      title: "Verified",
+                      text: "Your Certificate is verified by Bug2Build!",
+                      icon: "success"
+                    });
+                }
+            });
+            
+            
+        });
+        console.log(params,userId)
+        fetch('https://contributors.bug2build.in/contributors.json')
+            .then(res => res.json())
+            .then(data => {
+                const contributor = data.find(item => item.uniqueId === userId);
+                if (!contributor) {
+                document.getElementById("membercard").style.display = "none";
+                document.getElementById("header").innerHTML = "Contributor Not Found";
+                Swal.fire({
+                      title: "Not Found",
+                      text: "Contributor is not able to verified by Bug2Build!",
+                      icon: "error"
+                    });
+                // window.location.href = "/";    
+                } 
+                console.log(contributor)
+                document.getElementById("name").innerHTML =
+                    `${contributor.name} <span class="uid">${contributor.uniqueId}</span>`;
+
+                document.getElementById("image").src = contributor.profileImage;
+                document.getElementById("date").innerText = contributor.date;
+                document.getElementById("details").innerText = contributor.details;
+                document.getElementById("certificate-btn").href = contributor.certificateUrl;
+                // document.getElementById("verify-btn").href = contributor.verificationUrl;
+            });
+
+    </script>
+</body>
+
+</html>

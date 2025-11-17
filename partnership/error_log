@@ -1,0 +1,273 @@
+[10-Nov-2025 05:11:20 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 05:11:20 UTC] Email send failed: SMTP Error: Could not authenticate.
+[10-Nov-2025 05:43:40 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:43:43 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:47:50 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:47:51 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:50:09 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:50:29 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:52:26 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:52:28 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 05:52:37 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 06:02:07 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 06:06:10 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:28 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:28 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:28 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:41 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:41 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:02:41 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:39:18 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:40:40 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:42:55 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:42:55 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 07:43:30 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 08:14:53 UTC] PHP Fatal error:  Uncaught Dotenv\Exception\InvalidPathException: Unable to read any of the environment file(s) at [/home/cffdjdcj/partnership.bug2build.in/.env]. in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php:68
+Stack trace:
+#0 /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Dotenv.php(222): Dotenv\Store\FileStore->read()
+#1 /home/cffdjdcj/partnership.bug2build.in/index.php(15): Dotenv\Dotenv->load()
+#2 {main}
+  thrown in /home/cffdjdcj/partnership.bug2build.in/vendor/vlucas/phpdotenv/src/Store/FileStore.php on line 68
+[10-Nov-2025 08:21:08 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 08:26:37 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 08:28:35 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 08:28:35 UTC] Email send failed: SMTP Error: Could not authenticate.
+[10-Nov-2025 08:28:51 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 08:30:15 UTC] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name or service not known
+[10-Nov-2025 08:30:15 UTC] Email send failed: SMTP Error: Could not authenticate.
+[10-Nov-2025 08:41:50 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:42:30 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:43:36 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:43:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:44:41 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:44:42 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:45:07 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 08:52:08 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 09:18:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 09:28:09 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 09:44:05 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 09:45:46 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:07:00 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:11:55 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:12:21 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:13:10 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:13:11 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:21:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:39:06 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:44:21 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 10:45:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 11:27:17 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 11:27:58 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 11:57:50 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 11:59:23 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 11:59:24 UTC] Email send failed: SMTP Error: Could not authenticate.
+[10-Nov-2025 12:13:06 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 12:21:50 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 12:28:33 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 13:28:56 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 13:34:36 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 13:56:59 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 14:03:15 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 14:14:29 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 14:52:35 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 14:59:46 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 15:45:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 15:45:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 16:57:12 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 17:34:03 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 17:34:21 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 20:45:02 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[10-Nov-2025 22:47:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 01:22:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 04:02:22 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 04:44:53 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 05:15:36 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 05:45:38 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 05:45:42 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 07:20:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 07:22:19 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 07:41:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 08:29:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 08:29:27 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 09:02:43 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 09:40:44 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 09:59:13 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 10:59:42 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 11:40:10 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 11:51:25 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 11:57:20 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 13:14:22 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 13:17:27 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 13:17:27 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 13:59:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 14:50:58 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 16:03:45 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 16:30:04 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 16:34:32 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 16:34:36 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 19:04:57 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 19:24:19 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[11-Nov-2025 22:37:40 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 00:07:08 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 00:16:49 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 01:33:23 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 01:34:00 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 03:15:41 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 03:15:46 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 03:15:46 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 03:16:08 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 03:16:08 UTC] Email send failed: SMTP Error: Could not authenticate.
+[12-Nov-2025 04:51:05 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 05:10:56 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 05:33:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 05:49:40 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 05:50:21 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 05:57:22 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 06:29:57 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 08:09:58 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:01:36 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:01:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:03:35 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:03:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:05:13 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:05:13 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:05:13 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:05:14 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:05:22 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 10:20:58 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 12:10:04 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 12:55:06 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 13:11:38 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 13:21:29 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 13:50:21 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 14:06:59 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 14:11:12 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 15:39:42 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 15:43:40 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 16:26:59 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 17:39:43 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[12-Nov-2025 22:35:59 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 01:09:37 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 04:08:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 08:32:03 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 08:34:03 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 11:39:34 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 13:19:46 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 13:28:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 14:14:59 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 15:07:12 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 16:24:19 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 16:38:55 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 17:23:29 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 17:36:17 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
+[13-Nov-2025 17:54:12 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'cffdjdcj_bhoumicgarg'@'localhost' (using password: NO)
