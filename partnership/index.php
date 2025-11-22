@@ -1,4 +1,5 @@
-<?php
+
+<?php include_once "./components/settings.php" ?><?php
 // Enable error reporting for development
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
@@ -181,21 +182,8 @@ function sendConfirmationEmail($data, $smtp_host, $smtp_port, $smtp_username, $s
     </style>
 </head>
 <body>
-    <header class="header">
-        <a href="./" class="logo"><img src="images/logo_dark_transparent.png" height="50" width="50" /></a>
-        <nav class="nav">
-            <a href="https://bug2build.in/">Home</a>
-            <a href="https://bug2build.in/about_us.html">About</a>
-            <a href="https://events.bug2build.in">Events</a>
-            <a href="https://teams.bug2build.in/">Team</a>
-            <a href="https://contributors.bug2build.in">Contributors</a>
-            <a href="https://partnership.bug2build.in/">Partnership</a>
-            <a href="https://bug2build.in/index.html#contact">Contact</a>
-        </nav>
-        <div class="hamburger" aria-label="Open menu" role="button">
-            <span></span><span></span><span></span>
-        </div>
-    </header>
+    
+    <?php include_once '../components/header.php'; ?>
     <h1>Enquiry with Bug2Build</h1>
 <div class="container">
 

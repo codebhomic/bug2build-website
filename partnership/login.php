@@ -1,4 +1,5 @@
-<?php
+
+<?php include_once "./components/settings.php" ?><?php
 session_start();
 
 // Database configuration
@@ -97,21 +98,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </style>
 </head>
 <body>
-    <header class="header">
-        <a href="./" class="logo"><img src="images/logo_dark_transparent.png" height="50" width="50" /></a>
-        <nav class="nav">
-            <a href="https://bug2build.in/">Home</a>
-            <a href="https://bug2build.in/about_us.html">About</a>
-            <a href="https://events.bug2build.in">Events</a>
-            <a href="https://teams.bug2build.in/">Team</a>
-            <a href="https://contributors.bug2build.in">Contributors</a>
-            <a href="https://partnership.bug2build.in/">Partnership</a>
-            <a href="https://bug2build.in/index.html#contact">Contact</a>
-        </nav>
-        <div class="hamburger" aria-label="Open menu" role="button">
-            <span></span><span></span><span></span>
-        </div>
-    </header>
+    <?php include_once '../components/header.php'; ?>
     <section class="section-login">
     <div class="login-container">
         <div class="login-card">
