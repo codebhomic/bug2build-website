@@ -148,7 +148,8 @@
             
         });
         console.log(params,userId)
-        fetch('https://contributors.bug2build.in/contributors.json')
+        fetch('contributors.json')
+        // fetch('https://contributors.bug2build.in/contributors.json')
             .then(res => res.json())
             .then(data => {
                 const contributor = data.find(item => item.uniqueId === userId);
