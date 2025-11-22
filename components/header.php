@@ -8,6 +8,7 @@
             ["Events", SITE_URL."events", "fpmskzsv"],
             ["Team", SITE_URL."teams", "dxjqoygy"],
             ["Contributors", SITE_URL."contributors", "hrjifpbq"],
+            ["Partnership", SITE_URL."partnership", "hrjifpbq"],
             ["Contact", SITE_URL."#contact", "rhvddzym"]
         ];
 

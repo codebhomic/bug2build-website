@@ -1,5 +1,5 @@
 
-<?php include_once "./components/settings.php" ?><?php
+<?php include_once "../components/settings.php" ?><?php
 session_start();
 
 // Database configuration
@@ -191,65 +191,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
     </div></section>
 <!-- Footer Section  -->
-    <section class="contact-footer">
-        <div class="footer-container">
-            <!-- Left Side - Categories -->
-            <div class="footer-left" data-aos="fade-right" data-aos-delay="300">
-                <h2 class="footer-title">Where we are?</h2>
-
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109802.68309989605!2d76.52336477493627!3d30.6808816975677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fe5b795735cfd%3A0xb287b4430b6720fb!2sCGC%20University%2C%20Mohali!5e0!3m2!1sen!2sin!4v1761480127712!5m2!1sen!2sin"
-                    width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-
-                <!-- <ul class="footer-links">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">All Events</a></li>
-                    <li><a href="#">Our Team</a></li>
-                    <li><a href="#">Our Blogs</a></li>
-                </ul> -->
-
-                <!-- <h2 class="footer-title">More</h2>
-                <ul class="footer-links">
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Blogs</a></li>
-                </ul> -->
-            </div>
-            <!-- Right Side - Contact -->
-            <div class="footer-right" data-aos="fade-left" data-aos-delay="300">
-                <h2 class="footer-title">Contact Us</h2>
-                <p class="footer-desc">Have questions or want to collaborate? Reach out to us!</p>
-                <p class="footer-desc">Email: <a href="#" style="color: #006aff;">contact@bug2build.in</a></p>
-
-                <!-- <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required />
-                    <input type="email" placeholder="Your Email" required />
-                    <textarea rows="4" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="join-btn">
-                        <div class="btn-shine"></div>Send Message
-                    </button>
-                </form> -->
-
-                <div class="footer-social">
-                    <a target="_blank" href="https://github.com/bug2build-group"><i class="fab fa-github fa-2x"></i></a>
-                    <a target="_blank" href="https://bit.ly/bug2build-group"><i
-                            class="fa-brands fa-whatsapp fa-2x"></i></a>
-                    <a target="_blank" href="https://www.linkedin.com/company/bug2builds/"><i
-                            class="fab fa-linkedin fa-2x"></i></a>
-                    <a target="_blank" href="https://www.instagram.com/_bug2build_/"><i
-                            class="fa-brands fa-instagram fa-2x"></i></a>
-                </div>
-            </div>
-        </div>
-
-    </section>
-    <div class="footer-rights">
-        &copy; 2025 Bug2Build. All rights reserved.
-    </div>
-    <!-- Footer Section  -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
-    <script src="js/login.js"></script>
-</body>
-</html>
+<?php include_once '../components/footer.php'; ?>
+    
