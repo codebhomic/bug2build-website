@@ -149,9 +149,11 @@
           </div>
         </div>
 
+        <!-- Rural Government School Workshop  -->
         <div
           class="event-card highlight-event"
           data-date="2025-10-16"
+          onclick="window.location='event/awareness_majatri.html'"
           data-title="Digital Literacy and Technology Awareness Workshop"
           data-image="images/Digital Awareness Programs for Rural School Students.jpg"
         >
@@ -189,6 +191,7 @@
           </div>
         </div>
 
+        <!-- IIT Ropar Workshop -->
         <div
           class="event-card highlight-event"
           data-date="2025-11-08"
