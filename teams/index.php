@@ -131,7 +131,7 @@
           <div class="particle-effect"></div>
           <img src="images/teams/tech/Harnoor_Kaur.jpeg" alt="Member" class="profile-photo" />
           <h3 class="member-name">Harnoor Kaur</h3>
-          <p class="member-position">Project Lead</p>
+          <p class="member-position"> Project Lead</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/harnoor-kaur-a231b4345/" class="fab fa-linkedin"></i></a>
             <!-- <a href="#"><i class="fab fa-github"></i></a> -->
