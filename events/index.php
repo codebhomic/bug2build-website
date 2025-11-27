@@ -153,7 +153,7 @@
         <div
           class="event-card highlight-event"
           data-date="2025-10-16"
-          onclick="window.location='event/awareness_majatri.html'"
+          onclick="window.location='event/awareness_majatri.php'"
           data-title="Digital Literacy and Technology Awareness Workshop"
           data-image="images/Digital Awareness Programs for Rural School Students.jpg"
         >
@@ -274,8 +274,8 @@
                              class="fas fa-chevron-down"></i></button>
                 </div>
             </div>
-            
-        <div
+        <!-- Hackathon 2026 -->
+        <!-- <div
           class="event-card"
           data-date="2026-02-25"
           data-title="Hackathon 2026: Build the Future"
@@ -308,7 +308,7 @@
               <i class="fas fa-chevron-down"></i>
             </button>
           </div>
-        </div>
+        </div> -->
       </div>
     </section>
 

@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<?php include_once '../../components/settings.php' ?>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -15,9 +16,9 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
     <link rel="stylesheet" href="https://bug2build.in/css/header.css">
-    <link rel="stylesheet" href="../css/events-page.css">
-    <link rel="stylesheet" href="../css/footer.css">
-    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="<?= ASSETS_URL ?>css/events-page.css">
+    <link rel="stylesheet" href="<?= ASSETS_URL ?>css/footer.css">
+    <link rel="stylesheet" href="<?= ASSETS_URL ?>css/header.css">
   <link rel="apple-touch-icon" sizes="180x180" href="https://bug2build.in/images/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://bug2build.in/images/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="https://bug2build.in/images/favicon-16x16.png">
@@ -28,7 +29,7 @@
 
     <header class="header">
         <a href="./" class="logo">
-          <img src="../images/logo_dark_transparent.png" height="50" width="50" alt="Website Logo"/>
+          <img src="<?= ASSETS_URL ?>images/logo_dark_transparent.png" height="50" width="50" alt="Website Logo"/>
        </a>
         <nav class="nav">
             <a href="https://bug2build.in/">Home</a>
