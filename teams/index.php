@@ -55,8 +55,8 @@
           <p class="member-position">Co-Founder, Research & Tech Head</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/bhomicgarg/"><i class="fab fa-linkedin"></i></a>
-            <a href="GitHub.com/codebhomic"><i class="fab fa-github"></i></a>
-            <a href="Instagram.com/bhomicgarg"><i class="fab fa-instagram"></i></a>
+            <!-- <a href="GitHub.com/codebhomic"><i class="fab fa-github"></i></a>
+            <a href="Instagram.com/bhomicgarg"><i class="fab fa-instagram"></i></a> -->
           </div>
         </div>
 
@@ -71,6 +71,34 @@
           <p class="member-position">Marketing Head, Graphics Desgin Head</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/saransh-gupta-4817b6313/"><i class="fab fa-linkedin"></i></a>
+            <!-- <a href="#"><i class="fab fa-github"></i></a> -->
+            <!-- <a href="#"><i class="fab fa-instagram"></i></a> -->
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/board/vaagishathakur.jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Vaagisha Thakur </h3>
+          <p class="member-position">Assistent Secretary</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/vaagisha-thakur-7105bb321"><i class="fab fa-linkedin"></i></a>
+            <!-- <a href="#"><i class="fab fa-github"></i></a> -->
+            <!-- <a href="#"><i class="fab fa-instagram"></i></a> -->
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/board/Assistant Secretary .jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Harnoor Kaur</h3>
+          <p class="member-position">Assistent Secretary</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/harnoor-kaur-40a0b6392/"><i class="fab fa-linkedin"></i></a>
             <!-- <a href="#"><i class="fab fa-github"></i></a> -->
             <!-- <a href="#"><i class="fab fa-instagram"></i></a> -->
           </div>
@@ -91,9 +119,22 @@
           <h3 class="member-name">Harshpreet Singh</h3>
           <p class="member-position">Assistent Tech Head</p>
           <div class="social-links">
-            <a href="https://github.com/Harshpreet-Singh"><i class="fab fa-github"></i></a>
+            <!-- <a href="https://github.com/Harshpreet-Singh"><i class="fab fa-github"></i></a> -->
             <a href="https://www.linkedin.com/in/harshpreet-singh-989419225 "><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/harshpreet170607"><i class="fab fa-instagram"></i></a>
+            <!-- <a href="https://www.instagram.com/harshpreet170607"><i class="fab fa-instagram"></i></a> -->
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/tech/Harnoor_Kaur.jpeg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Harnoor Kaur</h3>
+          <p class="member-position">Core Tech Member</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/harnoor-kaur-a231b4345/" class="fab fa-linkedin"></i></a>
+            <!-- <a href="#"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
 
@@ -106,7 +147,7 @@
           <p class="member-position">Core Tech Member</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/sneha-bansal-94a45135b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/codebysneha1"><i class="fab fa-github"></i></a>
+            <!-- <a href="https://github.com/codebysneha1"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
 
@@ -131,22 +172,37 @@
           <p class="member-position">Core Tech Member</p>
           <div class="social-links">
             <a href=" www.linkedin.com/in/saurabh-babu-5b9a35385" class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/saurabhpal2363"><i class="fab fa-github"></i></a>
+            <!-- <a href="https://github.com/saurabhpal2363"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
-        
+
         <div class="member-card">
           <div class="particle-effect"></div>
           <div class="particle-effect"></div>
           <div class="particle-effect"></div>
-          <img src="images/teams/tech/Harnoor_Kaur.jpeg" alt="Member" class="profile-photo" />
-          <h3 class="member-name">Harnoor Kaur</h3>
+          <img src="images/teams/tech/Jatin.jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Jatin</h3>
           <p class="member-position">Core Tech Member</p>
           <div class="social-links">
-            <a href="#" class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
+            <a href=" https://in.linkedin.com/in/jatindiman" class="fab fa-linkedin"></i></a>
+            <!-- <a href="https://github.com/saurabhpal2363"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/tech/Prem Dogra.png" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Prem Dogra</h3>
+          <p class="member-position">Core Tech Member</p>
+          <div class="social-links">
+            <a href=" https://www.linkedin.com/in/prem-dogra-b76109338" class="fab fa-linkedin"></i></a>
+            <!-- <a href="https://github.com/saurabhpal2363"><i class="fab fa-github"></i></a> -->
+          </div>
+        </div>
+        
+        
         <!-- <div class="member-card">
           <div class="particle-effect"></div>
           <div class="particle-effect"></div>
@@ -189,8 +245,8 @@
           <h3 class="member-name">Himani</h3>
           <p class="member-position">Event Team Member</p>
           <div class="social-links">
-            <a href="https://www.linkedin.com/in/himani-verma-91532530b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"></i></a>
-            <a href=" https://github.com/himaniiiiiverma/himaniiiiiverma"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/himani-verma-91532530b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
+            <!-- <a href=" https://github.com/himaniiiiiverma/himaniiiiiverma"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
         
@@ -225,12 +281,25 @@
           <div class="particle-effect"></div>
           <div class="particle-effect"></div>
           <img src="images/teams/events/SAHIL JOSHI.jpg" alt="Member" class="profile-photo" />
-          <h3 class="member-name">SAHIL JOSHI</h3>
+          <h3 class="member-name">Sahil Joshi</h3>
           <p class="member-position">Event Team Member</p>
           <!--<div class="social-links">-->
             <!--<a href="https://www.linkedin.com/in/himani-verma-91532530b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"></i></a>-->
           <!--  <a href="#"><i class="fab fa-github"></i></a>-->
           <!--</div>-->
+        </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/events/Vinayak_pages-to-jpg-0001.jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Vinayak bansal </h3>
+          <p class="member-position">Event Team Member</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/vinayak-bansal-4a609238a"><i class="fab fa-linkedin"></i></a>
+            <!--  <a href="#"><i class="fab fa-github"></i></a>-->
+          </div>
         </div>
 
       </div>
@@ -311,9 +380,9 @@
           <h3 class="member-name">Harshpreet Singh</h3>
           <p class="member-position">Photography Team Member</p>
           <div class="social-links">
-            <a href="https://github.com/Harshpreet-Singh"><i class="fab fa-github"></i></a>
+            <!-- <a href="https://github.com/Harshpreet-Singh"><i class="fab fa-github"></i></a> -->
             <a href="https://www.linkedin.com/in/harshpreet-singh-989419225 "><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/harshpreet170607"><i class="fab fa-instagram"></i></a>
+            <!-- <a href="https://www.instagram.com/harshpreet170607"><i class="fab fa-instagram"></i></a> -->
           </div>
         </div>
         
@@ -400,6 +469,33 @@
             <a href="#"><i class="fab fa-github"></i></a> -->
           </div>
         </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/marketing/Akhil Parmar .jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Akhil Parmar </h3>
+          <p class="member-position">Marketing Team Member</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/akhil-parmar-580869313" class="fab fa-linkedin"></i></a>
+            <!-- <-- <a href="#"><i class="fab fa-github"></i></a> --> 
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <div class="particle-effect"></div>
+          <img src="images/teams/marketing/Mandeep .jpg" alt="Member" class="profile-photo" />
+          <h3 class="member-name">Mandeep Kaur </h3>
+          <p class="member-position">Marketing Team Member</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/mandeep-panesar" class="fab fa-linkedin"></i></a>
+            <!-- <-- <a href="#"><i class="fab fa-github"></i></a> --> 
+          </div>
+        </div>
+
       </div>
     </section>
     <!-- Marketing Team END-->
@@ -467,7 +563,7 @@
           <p class="member-position">Research Team Member</p>
           <div class="social-links">
              <a href="#" class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a> 
+            <!-- <a href="#"><i class="fab fa-github"></i></a>  -->
           </div>
         </div>
 
