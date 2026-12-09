@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# 1 — If the requested file or directory exists in root → serve it
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 2 — Try serving from public_html if the file exists there
+RewriteCond %{DOCUMENT_ROOT}/public_html/%{REQUEST_URI} -f [OR]
+RewriteCond %{DOCUMENT_ROOT}/public_html/%{REQUEST_URI} -d
+RewriteRule ^(.*)$ public_html/$1 [L]
+
+# 3 — Nothing exists → show standard 404
+RewriteRule ^ - [R=404,L]
